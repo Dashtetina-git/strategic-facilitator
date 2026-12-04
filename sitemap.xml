@@ -42,4 +42,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://strategic-facilitator.com/ru/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://strategic-facilitator.com/privacy/"/>
   </url>
+  <url>
+    <loc>https://strategic-facilitator.com/faq/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://strategic-facilitator.com/ru/faq/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
 </urlset>
