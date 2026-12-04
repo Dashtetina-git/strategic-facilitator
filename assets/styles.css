@@ -251,3 +251,18 @@ html[lang="ru"] .faq-title { font-family: "EB Garamond", Georgia, serif; font-st
 .faq details p { margin: 0 0 1.1em; max-width: 46em; }
 .site-links { display: flex; gap: 1.5em; margin-top: 2.5em; font-size: .9em; }
 .site-links a { color: var(--navy); }
+
+/* ---------- colleague quote (normal flow, above FAQ) ---------- */
+.praise {
+  background: var(--sand);
+  padding: clamp(48px, 7vw, 96px) max(16px, calc((100% - 984px) / 2)) 0;
+  font-size: clamp(16px, 1.6vw, 20px);
+  line-height: 1.45;
+}
+.praise figure { margin: 0; border-left: 3px solid var(--red); padding-left: 1.2em; }
+.praise blockquote { margin: 0; font-size: 1.15em; max-width: 46em; }
+.praise blockquote p { margin: 0 0 .8em; }
+.praise figcaption { font-size: .9em; }
+.praise figcaption a { color: var(--navy); }
+.praise .note { opacity: .7; }
+.praise + .faq { padding-top: clamp(40px, 5vw, 64px); }
